@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link id="tema" rel="stylesheet" href="them1.css">
+    <title>Document</title>
+    <style>
+        html, body {
+             user-select: none; /* Desativa a seleção de texto */
+             -webkit-user-select: none; /* Chrome/Safari */
+             -moz-user-select: none; /* Firefox */
+             -ms-user-select: none; /* IE/Edge */
+        }
+    </style>
+</head>
+
+<header>
+    <p class="title">calc</p>
+    
+    <div class="content-toggle">
+        <p class="theme">THEME</p>
+    <div class="toggle">
+        <p>123</p>
+        <div class="bar">
+            <div class="ball" id="ball"></div>
+        </div>
+    </div>
+    </div>
+</header>
+
+<body>
+    <div class="layout">
+        <input type="text" id="calc" value="0" onkeydown="return false" autocomplete="off">
+        <div class="tcl">
+            <div class="button" onclick="nmr('7')">7</div>
+            <div class="button" onclick="nmr('8')">8</div>
+            <div class="button" onclick="nmr('9')">9</div>
+            <div class="button a" onclick="del()">DEL</div>
+            <div class="button" onclick="nmr('4')">4</div>
+            <div class="button" onclick="nmr('5')">5</div>
+            <div class="button" onclick="nmr('6')">6</div>
+            <div class="button" onclick="nmr('+')">+</div>
+            <div class="button" onclick="nmr('1')">1</div>
+            <div class="button" onclick="nmr('2')">2</div>
+            <div class="button" onclick="nmr('3')">3</div>
+            <div class="button" onclick="nmr('-')">-</div>
+            <div class="button" onclick="nmr('.')">.</div>
+            <div class="button" onclick="nmr('0')">0</div>
+            <div class="button" onclick="nmr('/')">/</div>
+            <div class="button" onclick="nmr('*')">x</div>
+            <div class="button a maior" onclick="resetr()">RESET</div>
+            <div class="button c maior" onclick="resultado()">=</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
